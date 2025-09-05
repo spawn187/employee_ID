@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "TARGET_API_URL": "https://example.app/api/ids",
+    "TARGET_API_KEY": "opcionális_jwt_vagy_api_key"
+  }
+}
